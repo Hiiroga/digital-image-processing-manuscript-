@@ -18,7 +18,7 @@ Aplikasi web berbasis Streamlit untuk memulihkan keterbacaan teks pada manuskrip
 
 2. **Jalankan aplikasi:**
    ```bash
-   streamlit run app.py
+   python -m streamlit run app.py
    ```
 
 3. Buka browser di `http://localhost:8501`, unggah gambar manuskrip, lalu atur parameter di sidebar.
