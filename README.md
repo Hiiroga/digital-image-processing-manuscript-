@@ -25,7 +25,7 @@ Aplikasi web berbasis Streamlit untuk memulihkan keterbacaan teks pada manuskrip
 
 ---
 
-## Tim Peneliti
+## Tim Peneliti 
 
 | Nama | NIM |
 |---|---|
